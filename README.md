@@ -1,6 +1,6 @@
 # PatchCore: Öznitelik Omurgası ve Zararsız Görüntü Değişimleri
 
-BİL458 Bilgisayarlı Görme dönem projesi. İrem \[İ\] ve Ahmet \[A\].
+BİL458 Bilgisayarlı Görme dönem projesi. Ekip: İrem Duman \[İ\] ve Ahmed Faruk Er \[A\].
 
 Bu dosya ekibin ortak arayüzünü tanımlar (iş akışı **1.5**). Kim hangi dosyayı yazar, modüller birbirine hangi boyutta tensör verir ve sonuçlar hangi formatta kaydedilir, hepsi burada. Bu kurallara uyan herkes, diğerinin işini beklemeden sahte veriyle çalışabilir.
 
@@ -14,12 +14,12 @@ Yerel repo (13 Aralık'ta düzenlendi). Drive'daki `MyDrive/computer_vision_proj
 
 ```
 patchcore-mvtec-robustness/
-├── teslim/      Classroom'a yüklenecekler: BIL458_Proje_AhmedFarukEr_IremDuman_tam_kosu.ipynb (deneyler baştan koşulmuş), BIL458_Proje_AhmedFarukEr_IremDuman_hazir_veri.ipynb (kayıtlı sonuçlarla koşulmuş), BIL458_Sunum.pptx / .pdf
+├── teslim/      Classroom'a yüklenecekler: BIL458_Proje_AhmedFarukEr_IremDuman.ipynb (deneyler baştan koşulmuş), BIL458_Proje_AhmedFarukEr_IremDuman_hazir_veri.ipynb (kayıtlı sonuçlarla koşulmuş), BIL458_Rapor_AhmedFarukEr_IremDuman.pdf, BIL458_Sunum_AhmedFarukEr_IremDuman.pptx
 ├── belgeler/    DURUM.md, PatchCore_Proje_iş_akışı_guncel.docx, demo_video_senaryosu.md, hocanın notebook şablonu (değiştirilmez)
 ├── notebooks/   BIL458_Proje.ipynb (birleştirilmiş, çıktısız; builder üretir), BIL458_Proje_tam_kosu.ipynb (RUN_EXPERIMENTS = True sürümü, Colab çıktılarıyla)
 │   ├── ekip/    00_setup_and_data, 01_backbone_patchcore, 01_backbone_patchcore_dinov2_A, 02_baseline_and_ablations, 03_metrics_viz_and_demo, 04_analiz
 │   └── eski/    eski Colab koşularının yedekleri (colab_ilk_calistirma, colab2_demosuz) ve tam koşu sürümünün çıktısız hali
-├── tools/       build_merged.py, build_tam_kosu.py, make_results_zip.py, build_sunum.js
+├── tools/       build_merged.py, build_tam_kosu.py, make_results_zip.py, build_sunum.js (yalnızca yerelde, repoda yok)
 ├── results.zip  ham sonuçların paketi (Drive'daki kopyası notebook'un indirdiği dosya)
 ├── src/         ortak Python modülleri (notebook'lar %%writefile ile yazar, diğerleri import eder)
 ├── data/        mvtec_index.csv (görüntü indeksi + train/val/test ayrımı)
@@ -29,7 +29,7 @@ patchcore-mvtec-robustness/
 
 Ham veri Drive'da değil, Colab'ın yerel diskinde (`/content/mvtec_ad`) durur. Her notebook başında `ensure_mvtec()` ile yaklaşık 3 dakikada iner.
 
-Klasör İrem'in Drive'ındadır. Ahmet'te Drive'ım altında yalnızca kısayol bulunmalı; aynı adla ikinci bir klasör olmamalı.
+Klasör İrem'in Drive'ındadır. Ahmed Faruk'ta Drive'ım altında yalnızca kısayol bulunmalı; aynı adla ikinci bir klasör olmamalı.
 
 ## 2\. `src/` dosyaları ve sahipleri
 
@@ -70,7 +70,7 @@ MVTEC_ROOT = ensure_mvtec()
 - `baseline.py` `DEFAULT_SIGMA`'yı imzada kullandığı için değer Bölüm 3'te önceden veriliyor.
 - Notebook `tools/build_merged.py` ile üretiliyor (`python tools/build_merged.py .`); kaynaklar `src/*.py` ve 00–04 notebook'ları. `src/` ya da kaynak notebook'lar değişirse notebook yeniden üretilmeli, hücreler elle düzeltilmemeli.
 - Builder modülleri notebook'a kopyalarken açıklama satırlarındaki iç belge atıflarını ("iş akışı X.Y", README bölüm numaraları) siler ve arayüz tablosuna [A]/[İ] açıklamasını ekler; hoca bu belgeleri görmüyor. `src/` dosyaları değişmez.
-- Teslim için asıl dosya `teslim/BIL458_Proje_AhmedFarukEr_IremDuman_tam_kosu.ipynb` (bütün deneyler Colab T4'te baştan koşuldu). Yedeği `teslim/BIL458_Proje_AhmedFarukEr_IremDuman_hazir_veri.ipynb`: builder çıktısının Colab T4'te Run all ile çalıştırılmış hali (13 Aralık, demo dahil, hatasız). Sonradan yalnızca markdown ya da yorum değişirse Colab'ı yeniden çalıştırmak gerekmez: builder yeniden çalıştırılır, değişen hücrelerin kaynağı teslim dosyasına aktarılır (çıktılar korunur) ve iki dosyanın kaynaklarının aynı olduğu kontrol edilir.
+- Teslim için asıl dosya `teslim/BIL458_Proje_AhmedFarukEr_IremDuman.ipynb` (bütün deneyler Colab T4'te baştan koşuldu). Yedeği `teslim/BIL458_Proje_AhmedFarukEr_IremDuman_hazir_veri.ipynb`: builder çıktısının Colab T4'te Run all ile çalıştırılmış hali (13 Aralık, demo dahil, hatasız). Sonradan yalnızca markdown ya da yorum değişirse Colab'ı yeniden çalıştırmak gerekmez: builder yeniden çalıştırılır, değişen hücrelerin kaynağı teslim dosyasına aktarılır (çıktılar korunur) ve iki dosyanın kaynaklarının aynı olduğu kontrol edilir.
 - Bölüm 10 demo: `demo(yol, degisim, siddet)` bir test görüntüsünü üç yöntemle skorlar. Modeller tam koşulardaki ayarlarla canlı kurulur (tohum 42, %10 coreset, temiz val eşiği; otokodlayıcı aynı adım sayısıyla eğitilir). Kayıtlı model ağırlığı yok.
 - Drive kullanılmıyor. `RUN_EXPERIMENTS = False` (varsayılan) iken kayıtlı sonuçlar `results.zip`'ten geliyor: önce notebook'un yanındaki (Colab'da `/content`) dosyaya bakılıyor, yoksa `RESULTS_URL`'den iniyor. `True` iken bütün deneyler baştan koşuluyor.
 - `results.zip` `tools/make_results_zip.py` ile üretiliyor (`python tools/make_results_zip.py .`). İçinde yalnızca ham sonuçlar var (`results/` altında); `results/tables/` ve `ablation_summary.csv` notebook'ta yeniden üretildiği için konmuyor. `results/` değişirse zip yeniden üretilip Drive'daki dosya güncellenmeli.
