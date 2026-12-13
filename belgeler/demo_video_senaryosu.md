@@ -10,7 +10,7 @@
 
 ## Çekimden önce (videoda görünmeyecek)
 
-1. `teslim/BIL458_Proje.ipynb` dosyasını Colab'da açın (Runtime → T4 GPU).
+1. `teslim/BIL458_Proje_AhmedFarukEr_IremDuman_hazir_veri.ipynb` dosyasını Colab'da açın (Runtime → T4 GPU).
 2. **Runtime → Run all** ile notebook'u çalıştırın. Yaklaşık 35 dk sürer, bitmesini bekleyin. Demo bölümüne kadar bütün tanımlar ve veri hazır olur. tile ve screw modelleri de bellekte kalır; videodaki çağrılar birkaç saniyede biter.
 3. Notebook'un **en altına yeni bir kod hücresi** ekleyin. Videoda tek tek çalıştırmak için bunun gibi dört hücre hazırlayın:
    ```python
