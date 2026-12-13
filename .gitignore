@@ -1,0 +1,15 @@
+# Python / Jupyter önbellekleri
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Notebook yerelde çalışınca oluşturduğu çalışma klasörü
+bil458_calisma/
+
+# results/ klasörünün paketi; tools/make_results_zip.py ile yeniden üretilir, asıl kopyası Drive'da
+results.zip
+
+# Office ve Windows geçici dosyaları
+~$*
+Thumbs.db
+desktop.ini

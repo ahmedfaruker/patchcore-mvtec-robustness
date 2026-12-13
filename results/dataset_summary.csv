@@ -1,0 +1,16 @@
+category,train_good,test_good,test_defect,type,n_defect_types,subset_train,subset_val,size,mode
+bottle,209,20,63,nesne,3,188,21,900x900,RGB
+cable,224,58,92,nesne,8,202,22,1024x1024,RGB
+capsule,219,23,109,nesne,5,197,22,1000x1000,RGB
+carpet,280,28,89,doku,5,252,28,1024x1024,RGB
+grid,264,21,57,doku,5,238,26,1024x1024,L
+hazelnut,391,40,70,nesne,4,352,39,1024x1024,RGB
+leather,245,32,92,doku,5,221,24,1024x1024,RGB
+metal_nut,220,22,93,nesne,4,198,22,700x700,RGB
+pill,267,26,141,nesne,7,240,27,800x800,RGB
+screw,320,41,119,nesne,5,288,32,1024x1024,L
+tile,230,33,84,doku,5,207,23,840x840,RGB
+toothbrush,60,12,30,nesne,1,54,6,1024x1024,RGB
+transistor,213,60,40,nesne,4,192,21,1024x1024,RGB
+wood,247,19,60,doku,5,222,25,1024x1024,RGB
+zipper,240,32,119,nesne,7,216,24,1024x1024,L

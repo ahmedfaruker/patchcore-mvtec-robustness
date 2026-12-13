@@ -1,0 +1,10 @@
+corruption,severity,mean,std,min
+blur,1,44.95,4.81,34.81
+blur,2,35.15,4.79,24.76
+blur,3,29.8,4.56,20.27
+brightness,1,28.24,2.76,23.3
+brightness,2,22.31,2.71,17.38
+brightness,3,17.67,2.54,12.69
+rotation,1,25.92,5.75,16.38
+rotation,2,21.94,5.28,12.46
+rotation,3,19.5,4.92,11.68

@@ -1,0 +1,48 @@
+{
+  "preprocessing": {
+    "resize": 256,
+    "crop": 224,
+    "normalize": "imagenet",
+    "corruption_applied": "after resize/crop, before normalization"
+  },
+  "corruptions": [
+    "clean",
+    "brightness",
+    "rotation",
+    "blur"
+  ],
+  "severity_params": {
+    "brightness": {
+      "0": 1.0,
+      "1": 1.1,
+      "2": 1.2,
+      "3": 1.35
+    },
+    "rotation": {
+      "0": 0.0,
+      "1": 2.0,
+      "2": 5.0,
+      "3": 10.0
+    },
+    "blur": {
+      "0": 0.0,
+      "1": 0.5,
+      "2": 1.0,
+      "3": 2.0
+    }
+  },
+  "default_severity": 2,
+  "rotation_padding": "reflection",
+  "mask_rotated_with_image": true,
+  "seeds": [
+    42,
+    100,
+    2026
+  ],
+  "validation": {
+    "val_ratio": 0.1,
+    "split_seed": 0,
+    "source": "official train/good",
+    "used_for": "threshold + ablation selection"
+  }
+}
